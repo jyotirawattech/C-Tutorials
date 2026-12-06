@@ -19,8 +19,8 @@
 
 The accepted-source archive contains one verified submission per solved problem,
 with original code, problem/submission links, dates, explanations and source-review
-notes. The twenty-nine standalone practice examples below are a separate, partly
-overlapping collection; they are not twenty-nine additional accepted solves.
+notes. The thirty standalone practice examples below are a separate, partly
+overlapping collection; they are not thirty additional accepted solves.
 
 Each archived solution also explains its [comparison with a named baseline](docs/comparison-guidance.md):
 what work or storage changes, why, the conditions and trade-offs, and the dated
@@ -72,6 +72,7 @@ In **pure C (C11)** systems programming:
 | **1071** | [**Greatest Common Divisor of Strings**](02_two_pointers_and_strings/1071_greatest_common_divisor_of_strings) | Strings | GCD-length prefix check with borrowed result | $\mathcal{O}(N+M)$ | $\mathcal{O}(1)$ | Locally tested adaptation; Accepted not captured |
 | **1365** | [**How Many Numbers Are Smaller Than the Current Number**](01_arrays_and_hashing/1365_how_many_numbers_are_smaller_than_the_current_number) | Arrays & Sorting | Heapsort and equal-value ranks for signed keys | $\Theta(N\log(N+1))$ worst case | $\Theta(N)$ scratch + output | Locally tested adaptation; Accepted not captured |
 | **1476** | [**Subrectangle Queries**](05_systems_data_structures/1476_subrectangle_queries) | Systems Data Structures | Eager writes to caller-owned row-major storage | $\Theta(A)$ update, $\Theta(1)$ read | $\Theta(1)$ auxiliary | Locally tested adaptation; Accepted not captured |
+| **1664** | [**Ways to Make a Fair Array**](01_arrays_and_hashing/1664_ways_to_make_a_fair_array) | Arrays & Prefix Sums | Alternating prefix and suffix balances | $\Theta(N)$ | $\Theta(1)$ auxiliary | Locally tested adaptation; Accepted not captured |
 | **1768** | [**Merge Strings Alternately**](02_two_pointers_and_strings/1768_merge_strings_alternately) | Two Pointers & Strings | Explicit byte lengths and caller-owned output | $\Theta(M+N+1)$ | $\Theta(1)$ auxiliary + output | Locally tested adaptation; Accepted not captured |
 | **2073** | [**Time Needed to Buy Tickets**](01_arrays_and_hashing/2073_time_needed_to_buy_tickets) | Arrays | Capped turn counts with checked 64-bit sum | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | Locally tested adaptation; Accepted not captured |
 
@@ -129,7 +130,7 @@ No external problem-platform access or package download is needed.
 make test
 ```
 
-This runs the runner's negative regressions, then compiles and executes twenty-nine
+This runs the runner's negative regressions, then compiles and executes thirty
 standalone practice implementations with strict warnings and fail-fast UBSan. If Apple's `leaks`
 tool is present, it runs a separate plain binary. Any nonzero leak-detector exit
 fails; a missing detector is explicitly skipped and is not a leak-free result.
