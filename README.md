@@ -19,8 +19,8 @@
 
 The accepted-source archive contains one verified submission per solved problem,
 with original code, problem/submission links, dates, explanations and source-review
-notes. The thirty standalone practice examples below are a separate, partly
-overlapping collection; they are not thirty additional accepted solves.
+notes. The thirty-one standalone practice examples below are a separate, partly
+overlapping collection; they are not thirty-one additional accepted solves.
 
 Each archived solution also explains its [comparison with a named baseline](docs/comparison-guidance.md):
 what work or storage changes, why, the conditions and trade-offs, and the dated
@@ -66,6 +66,7 @@ In **pure C (C11)** systems programming:
 | **0448** | [**Find All Numbers Disappeared in an Array**](01_arrays_and_hashing/0448_find_all_numbers_disappeared_in_an_array) | Arrays | Restored sign markers and exact output allocation | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ auxiliary + output | Locally tested adaptation; Accepted not captured |
 | **0460** | [**LFU Cache: checked ownership practice**](05_systems_data_structures/0460_lfu_cache) | Systems Data Structures | Direct key/frequency tables + per-frequency LRU; checked resource preparation and full teardown | $\mathcal{O}(1)$ domain-bounded get/put | $\Theta(K+F+N+B)$ including retained lists | Locally tested adaptation; Accepted not captured |
 | **0493** | [**Reverse Pairs**](07_divide_and_conquer/0493_reverse_pairs) | Divide & Conquer | Alternating merge buffers and read-only input | $\mathcal{O}(N\log N)$ | $\mathcal{O}(N)$ | Locally tested adaptation; Accepted not captured |
+| **0633** | [**Sum of Square Numbers**](06_binary_search_and_bits/0633_sum_of_square_numbers) | Two Pointers | Integer Square Root and Incremental Squares | $\Theta(\sqrt{c}+1)$ worst case | $\Theta(1)$ | Local assertions |
 | **0704** | [**Binary Search**](06_binary_search_and_bits/0704_binary_search) | Binary Search | Overflow-Safe Midpoint Calculation `low + (high-low)/2` | $\mathcal{O}(\log N)$ | $\mathcal{O}(1)$ | Local assertions |
 | **0739** | [**Daily Temperatures: output reuse practice**](02_two_pointers_and_strings/0739_daily_temperatures) | Arrays & Monotonic Stacks | Pending links in unfinished answer slots | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ auxiliary + output | Locally tested adaptation; Accepted not captured |
 | **0932** | [**Beautiful Array: checked allocation practice**](07_divide_and_conquer/0932_beautiful_array) | Divide & Conquer | Iterative parity expansion with checked allocation and partial-failure cleanup | $\mathcal{O}(N)$ | $\mathcal{O}(N)$ scratch + output | Locally tested adaptation; Accepted not captured |
@@ -113,6 +114,7 @@ C-Tutorials/
 │   └── 0460_lfu_cache/
 ├── 06_binary_search_and_bits/
 │   ├── 0136_single_number/
+│   ├── 0633_sum_of_square_numbers/
 │   └── 0704_binary_search/
 └── 07_divide_and_conquer/
     ├── 0493_reverse_pairs/
@@ -130,7 +132,7 @@ No external problem-platform access or package download is needed.
 make test
 ```
 
-This runs the runner's negative regressions, then compiles and executes thirty
+This runs the runner's negative regressions, then compiles and executes thirty-one
 standalone practice implementations with strict warnings and fail-fast UBSan. If Apple's `leaks`
 tool is present, it runs a separate plain binary. Any nonzero leak-detector exit
 fails; a missing detector is explicitly skipped and is not a leak-free result.
