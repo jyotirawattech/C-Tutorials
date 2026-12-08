@@ -19,8 +19,8 @@
 
 The accepted-source archive contains one verified submission per solved problem,
 with original code, problem/submission links, dates, explanations and source-review
-notes. The thirty-one standalone practice examples below are a separate, partly
-overlapping collection; they are not thirty-one additional accepted solves.
+notes. The thirty-two standalone practice examples below are a separate, partly
+overlapping collection; they are not thirty-two additional accepted solves.
 
 Each archived solution also explains its [comparison with a named baseline](docs/comparison-guidance.md):
 what work or storage changes, why, the conditions and trade-offs, and the dated
@@ -49,6 +49,7 @@ In **pure C (C11)** systems programming:
 | **0003** | [**Longest Substring Without Repeating Characters**](02_two_pointers_and_strings/0003_longest_substring_without_repeating_characters) | Two Pointers & Strings | Sliding Window + Direct ASCII Indexing (Zero Heap) | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | Local assertions |
 | **0020** | [**Valid Parentheses**](02_two_pointers_and_strings/0020_valid_parentheses) | Strings & Stack | Bounded LIFO Stack with Early Exit | $\mathcal{O}(N)$ | $\mathcal{O}(N)$ | Local assertions |
 | **0021** | [**Merge Two Sorted Lists**](03_linked_lists/0021_merge_two_sorted_lists) | Linked Lists | Sentinel Stack Dummy Node & In-Place Splicing | $\mathcal{O}(M+N)$ | $\mathcal{O}(1)$ | Local assertions |
+| **0027** | [**Remove Element**](01_arrays_and_hashing/0027_remove_element) | Two Pointers | Unordered hole filling with fewer source-level writes on some inputs | $\Theta(N+1)$ | $\Theta(1)$ | Locally tested adaptation; Accepted not captured |
 | **0033** | [**Search in Rotated Sorted Array**](06_binary_search_and_bits/0033_search_in_rotated_sorted_array) | Binary Search | Checked borrowed view with a reusable pivot | $\Theta(N)$ preparation, $\mathcal{O}(\log(N+1))$ per search | $\Theta(1)$ auxiliary | Locally tested adaptation; Accepted not captured |
 | **0084** | [**Largest Rectangle in Histogram**](02_two_pointers_and_strings/0084_largest_rectangle_in_histogram) | Arrays & Monotonic Stacks | Coalesced heights and caller-owned scratch | $\mathcal{O}(N)$ | $\mathcal{O}(C)$ caller scratch (worst case $C=N$) | Locally tested adaptation; Accepted not captured |
 | **0121** | [**Best Time to Buy and Sell Stock**](01_arrays_and_hashing/0121_best_time_to_buy_and_sell_stock) | Arrays | Running Prefix Minimum | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | Accepted source + local assertions/oracle |
@@ -89,6 +90,7 @@ C-Tutorials/
 │   └── run_tests.sh                       # Test execution and detector result reporting
 ├── 01_arrays_and_hashing/
 │   ├── 0001_two_sum/
+│   ├── 0027_remove_element/
 │   ├── 0121_best_time_to_buy_and_sell_stock/
 │   ├── 0189_rotate_array/
 │   ├── 0215_kth_largest_element_in_an_array/
@@ -132,7 +134,7 @@ No external problem-platform access or package download is needed.
 make test
 ```
 
-This runs the runner's negative regressions, then compiles and executes thirty-one
+This runs the runner's negative regressions, then compiles and executes thirty-two
 standalone practice implementations with strict warnings and fail-fast UBSan. If Apple's `leaks`
 tool is present, it runs a separate plain binary. Any nonzero leak-detector exit
 fails; a missing detector is explicitly skipped and is not a leak-free result.
@@ -198,7 +200,7 @@ unchanged.
 
 For the full solved set, open the [83-entry accepted-source catalog](leetcode/README.md).
 Run `make test-accepted` to check its metadata, source hashes and isolated C object
-compilation. This is separate from the sixteen behavioral practice harnesses and
+compilation. This is separate from the standalone behavioral practice harnesses and
 does not claim that every archived algorithm was rerun locally. Historical source
 limitations are documented in the [archive review notes](leetcode/review/README.md).
 
