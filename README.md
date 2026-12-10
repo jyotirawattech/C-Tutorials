@@ -19,8 +19,8 @@
 
 The accepted-source archive contains one verified submission per solved problem,
 with original code, problem/submission links, dates, explanations and source-review
-notes. The thirty-three standalone practice examples below are a separate, partly
-overlapping collection; they are not thirty-three additional accepted solves.
+notes. The thirty-four standalone practice examples below are a separate, partly
+overlapping collection; they are not thirty-four additional accepted solves.
 
 Each archived solution also explains its [comparison with a named baseline](docs/comparison-guidance.md):
 what work or storage changes, why, the conditions and trade-offs, and the dated
@@ -63,6 +63,7 @@ In **pure C (C11)** systems programming:
 | **0208** | [**Implement Trie (Prefix Tree)**](04_trees_and_graphs/0208_implement_trie) | Trees & Routing Tables | 26-ary Trie with Direct Indexing & Post-Order Teardown | $\mathcal{O}(L)$ | $\mathcal{O}(N \times \Sigma)$ | Local assertions |
 | **0215** | [**Kth Largest Element in an Array**](01_arrays_and_hashing/0215_kth_largest_element_in_an_array) | Arrays | Caller-supplied min-heap and read-only input | $\mathcal{O}(N+(N-K)\log(K+1))$ | $\mathcal{O}(K)$ | Locally tested adaptation; Accepted not captured |
 | **0226** | [**Invert Binary Tree**](04_trees_and_graphs/0226_invert_binary_tree) | Trees & Graphs | Recursive Child Pointer Swapping | $\mathcal{O}(N)$ | $\mathcal{O}(H)$ | Local assertions |
+| **0232** | [**Implement Queue using Stacks**](05_systems_data_structures/0232_implement_queue_using_stacks) | Systems Data Structures | Two checked stacks in one caller-owned buffer | $\Theta(1)$ amortized, $\Theta(C+1)$ worst case for peek or dequeue | $\Theta(C)$ caller storage | Locally tested adaptation; Accepted not captured |
 | **0355** | [**Design Twitter: corrected practice**](05_systems_data_structures/0355_design_twitter) | Systems Data Structures | Ring buffers + correct partial newest-first ordering | $\mathcal{O}(U+10T)$ feed | $\mathcal{O}(UK)$ allocated feed workspace | Locally tested adaptation; Accepted not captured |
 | **0432** | [**All O`one: ownership practice**](05_systems_data_structures/0432_all_oone_data_structure) | Systems Data Structures | Hash index + ordered buckets; checked updates and complete teardown | Expected $\mathcal{O}(1)$ update; worst $\mathcal{O}(K)$ | $\mathcal{O}(H+K+B)$ | Locally tested adaptation; Accepted not captured |
 | **0448** | [**Find All Numbers Disappeared in an Array**](01_arrays_and_hashing/0448_find_all_numbers_disappeared_in_an_array) | Arrays | Restored sign markers and exact output allocation | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ auxiliary + output | Locally tested adaptation; Accepted not captured |
@@ -113,6 +114,7 @@ C-Tutorials/
 │   └── 0226_invert_binary_tree/
 ├── 05_systems_data_structures/
 │   ├── 0146_lru_cache/
+│   ├── 0232_implement_queue_using_stacks/
 │   ├── 0355_design_twitter/
 │   ├── 0432_all_oone_data_structure/
 │   └── 0460_lfu_cache/
@@ -136,7 +138,7 @@ No external problem-platform access or package download is needed.
 make test
 ```
 
-This runs the runner's negative regressions, then compiles and executes thirty-three
+This runs the runner's negative regressions, then compiles and executes thirty-four
 standalone practice implementations with strict warnings and fail-fast UBSan. If Apple's `leaks`
 tool is present, it runs a separate plain binary. Any nonzero leak-detector exit
 fails; a missing detector is explicitly skipped and is not a leak-free result.
