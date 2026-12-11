@@ -19,8 +19,8 @@
 
 The accepted-source archive contains one verified submission per solved problem,
 with original code, problem/submission links, dates, explanations and source-review
-notes. The thirty-four standalone practice examples below are a separate, partly
-overlapping collection; they are not thirty-four additional accepted solves.
+notes. The thirty-five standalone practice examples below are a separate, partly
+overlapping collection; they are not thirty-five additional accepted solves.
 
 Each archived solution also explains its [comparison with a named baseline](docs/comparison-guidance.md):
 what work or storage changes, why, the conditions and trade-offs, and the dated
@@ -58,6 +58,7 @@ In **pure C (C11)** systems programming:
 | **0146** | [**LRU Cache**](05_systems_data_structures/0146_lru_cache) | Systems Data Structures | Doubly Linked List with Sentinels + Hash Table | $\mathcal{O}(1)$ | $\mathcal{O}(K)$ | Local assertions |
 | **0147** | [**Insertion Sort List**](03_linked_lists/0147_insertion_sort_list) | Linked Lists | Stable insertion with a sorted-tail check | $\Theta(N^2)$ worst case, $\Theta(N)$ on sorted input | $\Theta(1)$ | Locally tested adaptation; Accepted not captured |
 | **0189** | [**Rotate Array**](01_arrays_and_hashing/0189_rotate_array) | Arrays | Three in-place reversals | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | Locally tested adaptation; Accepted not captured |
+| **0198** | [**House Robber**](01_arrays_and_hashing/0198_house_robber) | Dynamic Programming | Checked rolling totals with explicit overflow failure | $\Theta(N+1)$ | $\Theta(1)$ | Locally tested adaptation; Accepted not captured |
 | **0206** | [**Reverse Linked List**](03_linked_lists/0206_reverse_linked_list) | Linked Lists | In-Place Three-Pointer Rewiring | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | Local assertions |
 | **0207** | [**Course Schedule: checked graph practice**](04_trees_and_graphs/0207_course_schedule) | Trees & Graphs | Kahn traversal on compact edge slices with checked allocations | $\mathcal{O}(V+E)$ | $\mathcal{O}(V+E)$ | Locally tested adaptation; Accepted not captured |
 | **0208** | [**Implement Trie (Prefix Tree)**](04_trees_and_graphs/0208_implement_trie) | Trees & Routing Tables | 26-ary Trie with Direct Indexing & Post-Order Teardown | $\mathcal{O}(L)$ | $\mathcal{O}(N \times \Sigma)$ | Local assertions |
@@ -95,6 +96,7 @@ C-Tutorials/
 │   ├── 0027_remove_element/
 │   ├── 0121_best_time_to_buy_and_sell_stock/
 │   ├── 0189_rotate_array/
+│   ├── 0198_house_robber/
 │   ├── 0215_kth_largest_element_in_an_array/
 │   ├── 0448_find_all_numbers_disappeared_in_an_array/
 │   └── 2073_time_needed_to_buy_tickets/
@@ -138,7 +140,7 @@ No external problem-platform access or package download is needed.
 make test
 ```
 
-This runs the runner's negative regressions, then compiles and executes thirty-four
+This runs the runner's negative regressions, then compiles and executes thirty-five
 standalone practice implementations with strict warnings and fail-fast UBSan. If Apple's `leaks`
 tool is present, it runs a separate plain binary. Any nonzero leak-detector exit
 fails; a missing detector is explicitly skipped and is not a leak-free result.
