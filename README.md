@@ -19,8 +19,8 @@
 
 The accepted-source archive contains one verified submission per solved problem,
 with original code, problem/submission links, dates, explanations and source-review
-notes. The thirty-five standalone practice examples below are a separate, partly
-overlapping collection; they are not thirty-five additional accepted solves.
+notes. The thirty-six standalone practice examples below are a separate, partly
+overlapping collection; they are not thirty-six additional accepted solves.
 
 Each archived solution also explains its [comparison with a named baseline](docs/comparison-guidance.md):
 what work or storage changes, why, the conditions and trade-offs, and the dated
@@ -57,6 +57,7 @@ In **pure C (C11)** systems programming:
 | **0141** | [**Linked List Cycle**](03_linked_lists/0141_linked_list_cycle) | Linked Lists | Floyd's Cycle-Finding Algorithm (Tortoise & Hare) | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | Local assertions |
 | **0146** | [**LRU Cache**](05_systems_data_structures/0146_lru_cache) | Systems Data Structures | Doubly Linked List with Sentinels + Hash Table | $\mathcal{O}(1)$ | $\mathcal{O}(K)$ | Local assertions |
 | **0147** | [**Insertion Sort List**](03_linked_lists/0147_insertion_sort_list) | Linked Lists | Stable insertion with a sorted-tail check | $\Theta(N^2)$ worst case, $\Theta(N)$ on sorted input | $\Theta(1)$ | Locally tested adaptation; Accepted not captured |
+| **0150** | [**Evaluate Reverse Polish Notation**](05_systems_data_structures/0150_evaluate_reverse_polish_notation) | Systems Data Structures | Checked evaluator with caller-owned operand stack | $\Theta(T+L)$ | $\Theta(C)$ caller scratch | Locally tested adaptation; Accepted not captured |
 | **0189** | [**Rotate Array**](01_arrays_and_hashing/0189_rotate_array) | Arrays | Three in-place reversals | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | Locally tested adaptation; Accepted not captured |
 | **0198** | [**House Robber**](01_arrays_and_hashing/0198_house_robber) | Dynamic Programming | Checked rolling totals with explicit overflow failure | $\Theta(N+1)$ | $\Theta(1)$ | Locally tested adaptation; Accepted not captured |
 | **0206** | [**Reverse Linked List**](03_linked_lists/0206_reverse_linked_list) | Linked Lists | In-Place Three-Pointer Rewiring | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | Local assertions |
@@ -116,6 +117,7 @@ C-Tutorials/
 │   └── 0226_invert_binary_tree/
 ├── 05_systems_data_structures/
 │   ├── 0146_lru_cache/
+│   ├── 0150_evaluate_reverse_polish_notation/
 │   ├── 0232_implement_queue_using_stacks/
 │   ├── 0355_design_twitter/
 │   ├── 0432_all_oone_data_structure/
@@ -140,7 +142,7 @@ No external problem-platform access or package download is needed.
 make test
 ```
 
-This runs the runner's negative regressions, then compiles and executes thirty-five
+This runs the runner's negative regressions, then compiles and executes thirty-six
 standalone practice implementations with strict warnings and fail-fast UBSan. If Apple's `leaks`
 tool is present, it runs a separate plain binary. Any nonzero leak-detector exit
 fails; a missing detector is explicitly skipped and is not a leak-free result.
