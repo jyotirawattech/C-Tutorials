@@ -19,8 +19,8 @@
 
 The accepted-source archive contains one verified submission per solved problem,
 with original code, problem/submission links, dates, explanations and source-review
-notes. The thirty-seven standalone practice examples below are a separate, partly
-overlapping collection; they are not thirty-seven additional accepted solves.
+notes. The thirty-eight standalone practice examples below are a separate, partly
+overlapping collection; they are not thirty-eight additional accepted solves.
 
 Each archived solution also explains its [comparison with a named baseline](docs/comparison-guidance.md):
 what work or storage changes, why, the conditions and trade-offs, and the dated
@@ -51,6 +51,7 @@ In **pure C (C11)** systems programming:
 | **0021** | [**Merge Two Sorted Lists**](03_linked_lists/0021_merge_two_sorted_lists) | Linked Lists | Sentinel Stack Dummy Node & In-Place Splicing | $\mathcal{O}(M+N)$ | $\mathcal{O}(1)$ | Local assertions |
 | **0027** | [**Remove Element**](01_arrays_and_hashing/0027_remove_element) | Two Pointers | Unordered hole filling with fewer source-level writes on some inputs | $\Theta(N+1)$ | $\Theta(1)$ | Locally tested adaptation; Accepted not captured |
 | **0033** | [**Search in Rotated Sorted Array**](06_binary_search_and_bits/0033_search_in_rotated_sorted_array) | Binary Search | Checked borrowed view with a reusable pivot | $\Theta(N)$ preparation, $\mathcal{O}(\log(N+1))$ per search | $\Theta(1)$ auxiliary | Locally tested adaptation; Accepted not captured |
+| **0083** | [**Remove Duplicates from Sorted List**](03_linked_lists/0083_remove_duplicates_from_sorted_list) | Linked Lists | Stable partition of borrowed duplicate nodes | $\Theta(N+1)$ | $\Theta(1)$ auxiliary | Locally tested adaptation; Accepted not captured |
 | **0084** | [**Largest Rectangle in Histogram**](02_two_pointers_and_strings/0084_largest_rectangle_in_histogram) | Arrays & Monotonic Stacks | Coalesced heights and caller-owned scratch | $\mathcal{O}(N)$ | $\mathcal{O}(C)$ caller scratch (worst case $C=N$) | Locally tested adaptation; Accepted not captured |
 | **0121** | [**Best Time to Buy and Sell Stock**](01_arrays_and_hashing/0121_best_time_to_buy_and_sell_stock) | Arrays | Running Prefix Minimum | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | Accepted source + local assertions/oracle |
 | **0136** | [**Single Number**](06_binary_search_and_bits/0136_single_number) | Bit Manipulation | Bitwise XOR Streaming Accumulator | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | Local assertions |
@@ -109,6 +110,7 @@ C-Tutorials/
 │   └── 1071_greatest_common_divisor_of_strings/
 ├── 03_linked_lists/
 │   ├── 0021_merge_two_sorted_lists/
+│   ├── 0083_remove_duplicates_from_sorted_list/
 │   ├── 0141_linked_list_cycle/
 │   ├── 0147_insertion_sort_list/
 │   └── 0206_reverse_linked_list/
@@ -144,7 +146,7 @@ No external problem-platform access or package download is needed.
 make test
 ```
 
-This runs the runner's negative regressions, then compiles and executes thirty-seven
+This runs the runner's negative regressions, then compiles and executes thirty-eight
 standalone practice implementations with strict warnings and fail-fast UBSan. If Apple's `leaks`
 tool is present, it runs a separate plain binary. Any nonzero leak-detector exit
 fails; a missing detector is explicitly skipped and is not a leak-free result.
