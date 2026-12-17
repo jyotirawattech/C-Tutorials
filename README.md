@@ -19,7 +19,7 @@
 
 The accepted-source archive contains one verified submission per solved problem,
 with original code, problem/submission links, dates, explanations and source-review
-notes. The forty standalone practice examples below are a separate, partly
+notes. The forty-one standalone practice examples below are a separate, partly
 overlapping collection. The archive count includes only verified Accepted sources.
 
 Each archived solution also explains its [comparison with a named baseline](docs/comparison-guidance.md):
@@ -81,6 +81,7 @@ In **pure C (C11)** systems programming:
 | **1365** | [**How Many Numbers Are Smaller Than the Current Number**](01_arrays_and_hashing/1365_how_many_numbers_are_smaller_than_the_current_number) | Arrays & Sorting | Heapsort and equal-value ranks for signed keys | $\Theta(N\log(N+1))$ worst case | $\Theta(N)$ scratch + output | Locally tested adaptation; Accepted not captured |
 | **1441** | [**Build an Array With Stack Operations**](05_systems_data_structures/1441_build_an_array_with_stack_operations) | Systems Data Structures | Validated pull iterator for stack operations | $\Theta(K+R)$ for an R-operation prefix | $\Theta(1)$ iterator state | Locally tested adaptation; Accepted not captured |
 | **1476** | [**Subrectangle Queries**](05_systems_data_structures/1476_subrectangle_queries) | Systems Data Structures | Eager writes to caller-owned row-major storage | $\Theta(A)$ update, $\Theta(1)$ read | $\Theta(1)$ auxiliary | Locally tested adaptation; Accepted not captured |
+| **1578** | [**Minimum Time to Make Rope Colorful**](01_arrays_and_hashing/1578_minimum_time_to_make_rope_colorful) | Arrays & Greedy | Checked read-only scan with a running maximum per color run | $\Theta(N+1)$ | $\Theta(1)$ auxiliary | Locally tested adaptation; Accepted not captured |
 | **1664** | [**Ways to Make a Fair Array**](01_arrays_and_hashing/1664_ways_to_make_a_fair_array) | Arrays & Prefix Sums | Alternating prefix and suffix balances | $\Theta(N)$ | $\Theta(1)$ auxiliary | Locally tested adaptation; Accepted not captured |
 | **1768** | [**Merge Strings Alternately**](02_two_pointers_and_strings/1768_merge_strings_alternately) | Two Pointers & Strings | Explicit byte lengths and caller-owned output | $\Theta(M+N+1)$ | $\Theta(1)$ auxiliary + output | Locally tested adaptation; Accepted not captured |
 | **2073** | [**Time Needed to Buy Tickets**](01_arrays_and_hashing/2073_time_needed_to_buy_tickets) | Arrays | Capped turn counts with checked 64-bit sum | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | Locally tested adaptation; Accepted not captured |
@@ -105,6 +106,7 @@ C-Tutorials/
 │   ├── 0198_house_robber/
 │   ├── 0215_kth_largest_element_in_an_array/
 │   ├── 0448_find_all_numbers_disappeared_in_an_array/
+│   ├── 1578_minimum_time_to_make_rope_colorful/
 │   ├── 2073_time_needed_to_buy_tickets/
 │   └── 2144_minimum_cost_of_buying_candies_with_discount/
 ├── 02_two_pointers_and_strings/
