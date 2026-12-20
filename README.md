@@ -19,7 +19,7 @@
 
 The accepted-source archive contains one verified submission per solved problem,
 with original code, problem/submission links, dates, explanations and source-review
-notes. The forty-one standalone practice examples below are a separate, partly
+notes. The forty-two standalone practice examples below are a separate, partly
 overlapping collection. The archive count includes only verified Accepted sources.
 
 Each archived solution also explains its [comparison with a named baseline](docs/comparison-guidance.md):
@@ -78,6 +78,7 @@ In **pure C (C11)** systems programming:
 | **0739** | [**Daily Temperatures: output reuse practice**](02_two_pointers_and_strings/0739_daily_temperatures) | Arrays & Monotonic Stacks | Pending links in unfinished answer slots | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ auxiliary + output | Locally tested adaptation; Accepted not captured |
 | **0932** | [**Beautiful Array: checked allocation practice**](07_divide_and_conquer/0932_beautiful_array) | Divide & Conquer | Iterative parity expansion with checked allocation and partial-failure cleanup | $\mathcal{O}(N)$ | $\mathcal{O}(N)$ scratch + output | Locally tested adaptation; Accepted not captured |
 | **1071** | [**Greatest Common Divisor of Strings**](02_two_pointers_and_strings/1071_greatest_common_divisor_of_strings) | Strings | GCD-length prefix check with borrowed result | $\mathcal{O}(N+M)$ | $\mathcal{O}(1)$ | Locally tested adaptation; Accepted not captured |
+| **1200** | [**Minimum Absolute Difference**](01_arrays_and_hashing/1200_minimum_absolute_difference) | Arrays & Sorting | Adjacent gaps after sorting with one contiguous output allocation | $T_{sort}(N)+\Theta(N+1)$ | $S_{sort}(N)+\Theta(1)$ auxiliary + output | Locally tested adaptation; Accepted not captured |
 | **1365** | [**How Many Numbers Are Smaller Than the Current Number**](01_arrays_and_hashing/1365_how_many_numbers_are_smaller_than_the_current_number) | Arrays & Sorting | Heapsort and equal-value ranks for signed keys | $\Theta(N\log(N+1))$ worst case | $\Theta(N)$ scratch + output | Locally tested adaptation; Accepted not captured |
 | **1441** | [**Build an Array With Stack Operations**](05_systems_data_structures/1441_build_an_array_with_stack_operations) | Systems Data Structures | Validated pull iterator for stack operations | $\Theta(K+R)$ for an R-operation prefix | $\Theta(1)$ iterator state | Locally tested adaptation; Accepted not captured |
 | **1476** | [**Subrectangle Queries**](05_systems_data_structures/1476_subrectangle_queries) | Systems Data Structures | Eager writes to caller-owned row-major storage | $\Theta(A)$ update, $\Theta(1)$ read | $\Theta(1)$ auxiliary | Locally tested adaptation; Accepted not captured |
@@ -106,6 +107,7 @@ C-Tutorials/
 │   ├── 0198_house_robber/
 │   ├── 0215_kth_largest_element_in_an_array/
 │   ├── 0448_find_all_numbers_disappeared_in_an_array/
+│   ├── 1200_minimum_absolute_difference/
 │   ├── 1578_minimum_time_to_make_rope_colorful/
 │   ├── 2073_time_needed_to_buy_tickets/
 │   └── 2144_minimum_cost_of_buying_candies_with_discount/
