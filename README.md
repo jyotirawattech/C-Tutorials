@@ -88,6 +88,7 @@ In **pure C (C11)** systems programming:
 | **1768** | [**Merge Strings Alternately**](02_two_pointers_and_strings/1768_merge_strings_alternately) | Two Pointers & Strings | Explicit byte lengths and caller-owned output | $\Theta(M+N+1)$ | $\Theta(1)$ auxiliary + output | Locally tested adaptation; Accepted not captured |
 | **2073** | [**Time Needed to Buy Tickets**](01_arrays_and_hashing/2073_time_needed_to_buy_tickets) | Arrays | Capped turn counts with checked 64-bit sum | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | Locally tested adaptation; Accepted not captured |
 | **2144** | [**Minimum Cost of Buying Candies With Discount**](01_arrays_and_hashing/2144_minimum_cost_of_buying_candies_with_discount) | Arrays & Greedy | Bounded price histogram with discount phase carried across buckets | $\Theta(N+V)$ | $\Theta(V)$ auxiliary | Locally tested adaptation; Accepted not captured |
+| **3532** | [**Path Existence Queries in a Graph I**](04_trees_and_graphs/3532_path_existence_queries_in_a_graph_i) | Graph Connectivity | Sparse sorted gap boundaries | $\Theta(N+1)$ build and $\mathcal{O}(1+\log(B+1))$ per query | $\Theta(B)$ boundary storage | Locally tested adaptation; Accepted not captured |
 
 ---
 
